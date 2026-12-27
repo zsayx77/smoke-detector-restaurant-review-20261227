@@ -1,15 +1,17 @@
 """Smoke Detector Restaurant Review entry.
 
-Writes one line: a kitchen smoke detector's restaurant review
-of the burnt dinner it watched happen.
+One line, in the voice of the kitchen smoke detector that
+watched dinner burn: it opens with its own alarm, reviews the
+cremated chicken and the tea-towel fanning, and closes on the
+only well-done thing in the room.
 """
 
 import os
 
 REVIEW = (
-    "One star: I screamed through the entire seating while the chef "
-    "waved a tea towel at me and served the chicken as charcoal "
-    "with a side of open windows."
+    "BEEP BEEP. One star: the chicken arrived cremated, the chef "
+    "fanned me \u2014 the critic \u2014 with a tea towel, and I was the "
+    "only well-done thing on the menu."
 )
 
 
